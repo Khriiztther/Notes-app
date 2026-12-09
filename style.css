@@ -137,3 +137,7 @@ body {
 .add-bttn:hover {
     background-color: var(--primary-hover);
 }
+
+.add-bttn:active {
+    transform: scale(0.97);
+}
