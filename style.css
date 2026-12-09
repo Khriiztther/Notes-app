@@ -85,3 +85,14 @@ body {
     background-color: var(--border);
     transform: scale(1.1);
 }
+
+.note-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background-color: var(--surface);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    margin-bottom: 24px;
+}
