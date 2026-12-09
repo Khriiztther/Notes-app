@@ -71,7 +71,7 @@ body {
     color: var(--text);
 }
 
-.theme.toggle {
+.theme-toggle-bttn {
     font-size: 1.4rem;
     background: none;
     border: none;
@@ -81,7 +81,7 @@ body {
     transition: background-color 0.2s ease, transform 0.2s;
 }
 
-.theme.toggle:hover {
+.theme-toggle-bttn:hover {
     background-color: var(--border);
     transform: scale(1.1);
 }
