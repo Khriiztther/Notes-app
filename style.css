@@ -80,3 +80,8 @@ body {
     border-radius: 8px;
     transition: background-color 0.2s ease, transform 0.2s;
 }
+
+.theme.toggle:hover {
+    background-color: var(--border);
+    transform: scale(1.1);
+}
