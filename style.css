@@ -70,3 +70,13 @@ body {
     font-size: 1.5rem;
     color: var(--text);
 }
+
+.theme.toggle {
+    font-size: 1.4rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 8px;
+    transition: background-color 0.2s ease, transform 0.2s;
+}
