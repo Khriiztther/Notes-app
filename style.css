@@ -1,0 +1,40 @@
+:root {
+    /* light mode*/
+    --bg: #f4f4f4;
+    --surface: #ffffff;
+    --text: #1e1e2e;
+    --text-muted: #6b6b80;
+    --border: #e2e2ea;
+    --primary: #6c5ce7;
+    --primary-hover: #5a4bd1;
+    --shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+
+    /*Card colors*/
+
+    --card-1: #e56f55;
+    --card-2: #da2525;
+    --card-3: #5593e5;
+    --card-4: #bc55e5;
+    --card-5: #5bdff7;
+    --card-6: #f866cc;
+}
+
+/*Dark theme*/
+
+[data-theme="dark"] {
+    --bg: #1a1a24;
+    --surface: #252533;
+    --text: #f0f0f5;
+    --text-muted: #a0a0b8;
+    --border: #3a3a4d;
+    --primary: #8b7cf0;
+    --primary-hover: #9d8ff5;
+    --shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+
+    --card-1: #4a4420;
+    --card-2: #234a3a;
+    --card-3: #4a2a2e;
+    --card-4: #2a3d4a;
+    --card-5: #3a2a4a;
+    --card-6: #4a3a20;
+}
