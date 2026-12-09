@@ -38,3 +38,19 @@
     --card-5: #3a2a4a;
     --card-6: #4a3a20;
 }
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    padding: 24px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
