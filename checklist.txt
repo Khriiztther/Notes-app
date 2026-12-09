@@ -1,0 +1,56 @@
+Phase 1: Setup & Structure
+    1.1 Create project folder structure (index.html, style.css, app.js)
+
+    1.2 Link CSS and JS files in the HTML
+
+    1.3 Build the basic HTML skeleton (header, note input area, notes container)
+
+Phase 2: Core UI (HTML & CSS)
+
+    2.1 Style the layout (header, form, notes grid)
+
+    2.2 Style the "add note" form (title input, content textarea, button)
+
+    2.3 Style the note cards (title, body, delete/edit buttons)
+
+    2.4 Add responsive design (mobile-friendly)
+
+Phase 3: Core JavaScript Functionality
+
+    3.1 Select DOM elements with querySelector
+
+    3.2 Set up an array to hold notes (the data model)
+
+    3.3 Create a function to render notes to the DOM
+
+    3.4 Handle the "Add Note" form submission
+
+    3.5 Validate input (prevent empty notes)
+
+    3.6 Handle "Delete Note" button clicks (event delegation)
+
+Phase 4: Persistence (localStorage)
+
+    4.1 Save notes to localStorage on every change
+
+    4.2 Load notes from localStorage on page load
+
+    4.3 Handle the case where there are no saved notes
+
+Phase 5: Enhancements
+
+    5.1 Add an "Edit Note" feature
+
+    5.2 Add timestamps ("created at") to notes
+
+    5.3 Add a search/filter bar
+
+    5.4 Add a "delete all" or confirmation before deleting
+
+Phase 6: Polish
+
+    6.1 Add empty state ("No notes yet" message)
+
+    6.2 Add smooth transitions/animations
+
+    6.3 Final testing and cleanup

@@ -9,7 +9,20 @@
 </head>
 
 <body>
-
+    <header class="header">
+        <h1>My Notes</h1>
+        <button id="theme-toggle" class="theme-toggle-bttn" title="Toggle dark theme">
+            🌚
+        </button>
+    </header>
+    <main class="main">
+        <form id="note-form" class="note-form">
+            <input type="text" id="note-title" class="note-title-input" placeholder="Note title..." maxlength="60" />
+            <textarea id="content-area" class="content-area-input" placeholder="write your note here..."
+                rows="3"></textarea>
+            <button type="submit" class="add-bttn">➕ Add Note</button>
+        </form>
+    </main>
 </body>
 
 
