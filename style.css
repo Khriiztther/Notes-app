@@ -120,3 +120,20 @@ body {
     resize: vertical;
     min-height: 80px;
 }
+
+.add-bttn {
+    align-self: flex-start;
+    background-color: var(--primary);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-size: 1.4rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.add-bttn:hover {
+    background-color: var(--primary-hover);
+}
