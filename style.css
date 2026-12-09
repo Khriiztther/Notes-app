@@ -109,3 +109,9 @@ body {
     outline: none;
     transition: border-color 0.2s ease, box-shadow 0.2 ease;
 }
+
+.note-title-input:focus,
+.content-area-input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(108, 92, 231, 0.2);
+}
